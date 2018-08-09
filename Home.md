@@ -1,6 +1,6 @@
 Welcome to the CommDy wiki!
 
-The new CommDy now reads CSV file. The file should have three columns with headers "time", "group" and "individual" (in any order). For example,
+CommDy can now read rectangular CSV files. The input file should have three columns with headers "time", "group" and "individual" (in any order). For example,
 
 ```
 time,group,individual
@@ -13,7 +13,7 @@ day2,g1,i1
 day2,g2,i5
 ```
 
-If your data table has members of each group on the same row, you can use gtm2csv.py to convert to rectangular format. In the following, the input.csv is already rectangular.
+If your data table lists members of each group on the same row, you can use gtm2csv.py to convert it to rectangular format. In the following, the input.csv is already rectangular. We assume that you have installed [Pandas](https://pandas.pydata.org/pandas-docs/stable/install.html) and [cvxopt](https://cvxopt.org/install/index.html).
 
 ```
 $ cd CommDy/script
