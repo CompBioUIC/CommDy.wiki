@@ -4,7 +4,7 @@ Welcome to the CommDy wiki!
 Install the followings before proceeding:
 * [Python](https://www.python.org/downloads/)
 * [Pandas](https://pandas.pydata.org/)
-* [CVSOPT](https://cvxopt.org/install/index.html)
+* [CVXOPT](https://cvxopt.org/install/index.html)
 
 # Input format
 CommDy can now read rectangular CSV files. The input file should have three columns with headers "time", "group" and "individual" (in any order). For example,
